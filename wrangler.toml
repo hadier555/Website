@@ -1,0 +1,11 @@
+name = "gm-8ball-pool-server"
+main = "src/index.ts"
+compatibility_date = "2026-12-26"
+
+[[durable_objects.bindings]]
+name = "POOL_ROOMS"
+class_name = "PoolMatchRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["PoolMatchRoom"]
